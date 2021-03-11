@@ -18,9 +18,11 @@ Please review the Platform Specifics page for other specific settings you will h
 
 Add Required using Statements
 As a minimum you will need the following using statements:
+
 `
 using Sqo;
 `
+
 Define storable classes:
 
 Siaqodb stores class objects at its core. Please review the Supported types of members page to review details on what your objects can contain.
@@ -58,10 +60,11 @@ employee1.FirstName = "John";
 employee1.LastName = "Walter";
 siaqodb.StoreObject(employee1);
 `
+
 Retrieve objects from database:
 Example 1: get all companies from the database:
 `
-IObjectList<Company> companies = siaqodb.LoadAll<Company>();
+    IObjectList<Company> companies = siaqodb.LoadAll<Company>();
 `
 Example 2: get all employees that FirstName contains "John"
 `
